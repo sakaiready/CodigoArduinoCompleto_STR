@@ -1,0 +1,16 @@
+# Archivos de sistema de Windows
+Thumbs.db
+Desktop.ini
+
+# Carpetas de configuración de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Compilados de Arduino IDE
+*.bin
+*.elf
+*.hex
